@@ -1,0 +1,44 @@
+name: Traduzione
+description: Segnala una traduzione errata, mancante o poco chiara.
+title: "[Traduzione]: "
+labels: ["translation", "status: triage"]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Lingua
+      placeholder: "es. italiano, inglese, francese, ..."
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Pagina o sezione
+      placeholder: "es. pagina invio, email, console admin"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Testo attuale
+      description: Copia il testo come appare, senza dati personali.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested
+    attributes:
+      label: Traduzione proposta
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Contesto o screenshot
+      description: Se alleghi uno screenshot, oscura i dati personali.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: Ho rimosso dati personali, contenuti dei file, link di trasferimento attivi, password e token.
+          required: true

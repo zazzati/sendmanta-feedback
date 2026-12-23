@@ -1,0 +1,64 @@
+name: Miglioramento
+description: Proponi una nuova funzione o un miglioramento del servizio.
+title: "[Miglioramento]: "
+labels: ["improvement", "status: triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Descrivi il problema prima della soluzione. Non inserire dati personali,
+        contenuti dei file o link di trasferimento attivi.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area interessata
+      multiple: true
+      options:
+        - Invio file
+        - Download o link condiviso
+        - Portali o destinatari
+        - Account, accesso o pagamenti
+        - Email
+        - Console admin
+        - Sito, guide o traduzioni
+        - Altro
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Quale problema vuoi risolvere?
+      description: Descrivi la situazione attuale e chi ne beneficia.
+      placeholder: "Oggi, quando ..., devo ... Questo fa perdere tempo a ..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Cosa proponi?
+      description: Descrivi il comportamento desiderato, non solo la soluzione tecnica.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative o workaround
+      description: Hai provato un altro modo? Ci sono soluzioni simili?
+  - type: dropdown
+    id: benefit
+    attributes:
+      label: Quanto sarebbe utile?
+      options:
+        - Mi blocca completamente
+        - Mi fa perdere molto tempo
+        - Sarebbe comodo
+        - È solo un dettaglio
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: Ho rimosso dati personali, contenuti dei file, link di trasferimento attivi, password e token.
+          required: true

@@ -1,0 +1,65 @@
+name: Esperienza d'uso
+description: Segnala difficoltà d'uso, accessibilità o chiarezza.
+title: "[UX]: "
+labels: ["ux", "status: triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Non allegare screenshot con dati personali. Oscura nomi, email, link attivi,
+        contenuti dei file e qualsiasi credenziale.
+  - type: input
+    id: page
+    attributes:
+      label: Pagina o sezione
+      placeholder: "es. home, invio, portale, guida, console admin"
+    validations:
+      required: true
+  - type: textarea
+    id: difficulty
+    attributes:
+      label: Cosa è stato difficile o poco chiaro?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Cosa ti aspettavi?
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Dispositivo
+      options:
+        - Desktop
+        - Tablet
+        - Smartphone
+        - Non lo so
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Lingua dell'interfaccia
+      placeholder: "es. italiano, inglese, ..."
+  - type: dropdown
+    id: accessibility
+    attributes:
+      label: Riguarda accessibilità?
+      options:
+        - "No"
+        - Tastiera
+        - Lettore di schermo
+        - Contrasto o testo
+        - Vista o zoom
+        - Altro
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: Ho rimosso dati personali, contenuti dei file, link di trasferimento attivi, password e token.
+          required: true
