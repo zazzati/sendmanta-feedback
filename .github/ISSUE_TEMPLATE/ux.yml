@@ -1,59 +1,59 @@
-name: Esperienza d'uso
-description: Segnala difficoltà d'uso, accessibilità o chiarezza.
+name: Usability
+description: Report a usability, accessibility, or clarity problem.
 title: "[UX]: "
 labels: ["ux", "status: triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        Non allegare screenshot con dati personali. Oscura nomi, email, link attivi,
-        contenuti dei file e qualsiasi credenziale.
+        Do not attach screenshots containing personal data. Redact names, email
+        addresses, active links, file contents, and any credentials.
   - type: input
     id: page
     attributes:
-      label: Pagina o sezione
-      placeholder: "es. home, invio, portale, guida, console admin"
+      label: Page or section
+      placeholder: "e.g. home, upload, portal, guide, admin console"
     validations:
       required: true
   - type: textarea
     id: difficulty
     attributes:
-      label: Cosa è stato difficile o poco chiaro?
+      label: What was difficult or unclear?
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: Cosa ti aspettavi?
+      label: What did you expect?
     validations:
       required: true
   - type: dropdown
     id: device
     attributes:
-      label: Dispositivo
+      label: Device
       options:
         - Desktop
         - Tablet
         - Smartphone
-        - Non lo so
+        - Not sure
     validations:
       required: true
   - type: input
     id: language
     attributes:
-      label: Lingua dell'interfaccia
-      placeholder: "es. italiano, inglese, ..."
+      label: Interface language
+      placeholder: "e.g. English, Italian, ..."
   - type: dropdown
     id: accessibility
     attributes:
-      label: Riguarda accessibilità?
+      label: Is this about accessibility?
       options:
         - "No"
-        - Tastiera
-        - Lettore di schermo
-        - Contrasto o testo
-        - Vista o zoom
-        - Altro
+        - Keyboard
+        - Screen reader
+        - Contrast or text
+        - Vision or zoom
+        - Other
     validations:
       required: true
   - type: checkboxes
@@ -61,5 +61,5 @@ body:
     attributes:
       label: Privacy
       options:
-        - label: Ho rimosso dati personali, contenuti dei file, link di trasferimento attivi, password e token.
+        - label: I removed personal data, file contents, active transfer links, passwords, and tokens.
           required: true

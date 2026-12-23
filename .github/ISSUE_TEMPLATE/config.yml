@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Segnalazione di sicurezza privata
+  - name: Private security report
     url: https://github.com/zazzati/sendmanta-feedback/security/advisories/new
-    about: Non pubblicare vulnerabilità, credenziali o dati sensibili nelle issue.
+    about: Do not post vulnerabilities, credentials, or sensitive data in public issues.
   - name: SendManta
     url: https://sendmanta.com
-    about: Sito e servizio SendManta.
+    about: SendManta website and service.

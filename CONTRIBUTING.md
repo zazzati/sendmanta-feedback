@@ -1,54 +1,52 @@
-# Come contribuire alle segnalazioni
+# Contributing feedback
 
-Grazie per aiutarci a migliorare SendManta.
+Thank you for helping improve SendManta.
 
-## Prima di aprire una segnalazione
+## Before opening a report
 
-1. Cerca tra le issue aperte e chiuse: potrebbe esistere già una segnalazione
-   uguale o molto simile.
-2. Apri una sola issue per problema o proposta.
-3. Usa il modulo più adatto: bug, miglioramento, esperienza d'uso o traduzione.
-4. Se puoi, riprova il problema su https://sendmanta.com e indica se accade anche
-   su https://beta.sendmanta.com.
+1. Search open and closed issues: a similar report may already exist.
+2. Open one issue per problem or proposal.
+3. Use the most suitable form: bug, improvement, usability, or translation.
+4. If possible, retry the problem on https://sendmanta.com and note whether it
+   also happens on https://beta.sendmanta.com.
 
-## Informazioni utili
+## Useful information
 
-Includi, quando possibile:
+Include, when possible:
 
-- data e ora del problema;
-- versione o pagina del servizio;
-- dispositivo, browser, sistema operativo e lingua;
-- passaggi precisi per riprodurre;
-- risultato atteso;
-- risultato osservato;
-- messaggio di errore o screenshot con dati personali oscurati.
+- date and time of the problem;
+- service version or page;
+- device, browser, operating system, and language;
+- exact steps to reproduce;
+- expected result;
+- observed result;
+- error message or screenshot with personal data redacted.
 
-## Privacy e sicurezza
+## Privacy and security
 
-Rimuovi sempre dati personali, indirizzi email, IP, contenuti dei file, link di
-trasferimento attivi, password, token e chiavi API. Se il problema riguarda la
-sicurezza, non aprire una issue pubblica: usa il canale privato descritto in
+Always remove personal data, email addresses, IP addresses, file contents,
+active transfer links, passwords, tokens, and API keys. If the problem is a
+security issue, do not open a public issue: use the private channel described in
 [SECURITY.md](SECURITY.md).
 
-## Triage e priorità
+## Triage and priority
 
-Ogni segnalazione viene classificata considerando:
+Each report is classified by considering:
 
-- gravità e impatto sugli utenti;
-- riproducibilità e qualità delle informazioni;
-- utilità per più persone;
-- fattibilità tecnica e costo;
-- rischio per sicurezza, privacy e operatività.
+- severity and user impact;
+- reproducibility and quality of the information;
+- usefulness to multiple people;
+- technical feasibility and cost;
+- risk to security, privacy, and operations.
 
-Una proposta accettata non implica un impegno di rilascio o una data. Le
-modifiche possono essere sperimentate su beta.sendmanta.com e potrebbero essere
-modificate o annullate dopo la verifica.
+An accepted proposal does not imply a release commitment or a date. Changes may
+be tested on beta.sendmanta.com and may be modified or dropped after
+verification.
 
-## Regole di condotta
+## Conduct
 
-- Sii rispettoso: nessun insulto, molestia, discriminazione o divulgazione di
-  dati altrui.
-- Non pubblicare spam, contenuti promozionali non richiesti o segnalazioni
-  generate in modo massivo senza verifica.
-- Le pull request sono disabilitate: questo repository raccoglie segnalazioni,
-  non codice.
+- Be respectful: no insults, harassment, discrimination, or disclosure of
+  other people's data.
+- Do not post spam, unsolicited marketing, or bulk-generated reports without
+  verification.
+- Pull requests are disabled: this repository collects reports, not code.

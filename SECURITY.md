@@ -1,20 +1,20 @@
-# Sicurezza
+# Security
 
-Non aprire issue pubbliche per vulnerabilità, credenziali esposte o problemi che
-possano mettere a rischio dati di altre persone.
+Do not open public issues for vulnerabilities, exposed credentials, or problems
+that could put other people's data at risk.
 
-Usa la segnalazione privata di GitHub:
+Use GitHub private reporting:
 
 https://github.com/zazzati/sendmanta-feedback/security/advisories/new
 
-Includi, se possibile:
+Include, when possible:
 
-- descrizione del problema e impatto potenziale;
-- passaggi minimi per riprodurre;
-- versione o data dell'osservazione;
-- eventuale prova di concetto minima, senza danneggiare il servizio;
-- un recapito per essere ricontattato.
+- description of the problem and potential impact;
+- minimal steps to reproduce;
+- version or date of observation;
+- optional minimal proof of concept that does not damage the service;
+- a contact address for follow-up.
 
-Non includere segreti, contenuti di file di terzi, link di trasferimento attivi o
-dati personali non necessari. Se il problema riguarda dati personali, usa anche i
-canali ufficiali indicati sul sito https://sendmanta.com.
+Do not include secrets, third-party file contents, active transfer links, or
+unnecessary personal data. If the problem involves personal data, also use the
+official channels listed at https://sendmanta.com.

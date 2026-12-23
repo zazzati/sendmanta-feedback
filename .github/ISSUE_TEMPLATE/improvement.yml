@@ -1,58 +1,58 @@
-name: Miglioramento
-description: Proponi una nuova funzione o un miglioramento del servizio.
-title: "[Miglioramento]: "
+name: Improvement
+description: Suggest a new feature or an improvement to the service.
+title: "[Improvement]: "
 labels: ["improvement", "status: triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        Descrivi il problema prima della soluzione. Non inserire dati personali,
-        contenuti dei file o link di trasferimento attivi.
+        Describe the problem before the solution. Do not include personal data,
+        file contents, or active transfer links.
   - type: dropdown
     id: area
     attributes:
-      label: Area interessata
+      label: Affected area
       multiple: true
       options:
-        - Invio file
-        - Download o link condiviso
-        - Portali o destinatari
-        - Account, accesso o pagamenti
+        - File upload
+        - Download or shared link
+        - Portals or recipients
+        - Account, access, or payments
         - Email
-        - Console admin
-        - Sito, guide o traduzioni
-        - Altro
+        - Admin console
+        - Website, guides, or translations
+        - Other
     validations:
       required: true
   - type: textarea
     id: problem
     attributes:
-      label: Quale problema vuoi risolvere?
-      description: Descrivi la situazione attuale e chi ne beneficia.
-      placeholder: "Oggi, quando ..., devo ... Questo fa perdere tempo a ..."
+      label: What problem are you trying to solve?
+      description: Describe the current situation and who benefits from a change.
+      placeholder: "Today, when ..., I have to ... This costs time for ..."
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: Cosa proponi?
-      description: Descrivi il comportamento desiderato, non solo la soluzione tecnica.
+      label: What do you propose?
+      description: Describe the desired behavior, not only a technical solution.
     validations:
       required: true
   - type: textarea
     id: alternatives
     attributes:
-      label: Alternative o workaround
-      description: Hai provato un altro modo? Ci sono soluzioni simili?
+      label: Alternatives or workarounds
+      description: Have you tried another approach? Are there similar solutions?
   - type: dropdown
     id: benefit
     attributes:
-      label: Quanto sarebbe utile?
+      label: How useful would this be?
       options:
-        - Mi blocca completamente
-        - Mi fa perdere molto tempo
-        - Sarebbe comodo
-        - È solo un dettaglio
+        - It completely blocks me
+        - It wastes a lot of my time
+        - It would be convenient
+        - It is only a detail
     validations:
       required: true
   - type: checkboxes
@@ -60,5 +60,5 @@ body:
     attributes:
       label: Privacy
       options:
-        - label: Ho rimosso dati personali, contenuti dei file, link di trasferimento attivi, password e token.
+        - label: I removed personal data, file contents, active transfer links, passwords, and tokens.
           required: true

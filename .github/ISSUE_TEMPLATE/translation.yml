@@ -1,44 +1,44 @@
-name: Traduzione
-description: Segnala una traduzione errata, mancante o poco chiara.
-title: "[Traduzione]: "
+name: Translation
+description: Report an incorrect, missing, or unclear translation.
+title: "[Translation]: "
 labels: ["translation", "status: triage"]
 body:
   - type: input
     id: language
     attributes:
-      label: Lingua
-      placeholder: "es. italiano, inglese, francese, ..."
+      label: Language
+      placeholder: "e.g. English, Italian, French, ..."
     validations:
       required: true
   - type: input
     id: page
     attributes:
-      label: Pagina o sezione
-      placeholder: "es. pagina invio, email, console admin"
+      label: Page or section
+      placeholder: "e.g. upload page, email, admin console"
     validations:
       required: true
   - type: textarea
     id: current
     attributes:
-      label: Testo attuale
-      description: Copia il testo come appare, senza dati personali.
+      label: Current text
+      description: Copy the text as it appears, without personal data.
     validations:
       required: true
   - type: textarea
     id: suggested
     attributes:
-      label: Traduzione proposta
+      label: Suggested translation
     validations:
       required: true
   - type: textarea
     id: context
     attributes:
-      label: Contesto o screenshot
-      description: Se alleghi uno screenshot, oscura i dati personali.
+      label: Context or screenshot
+      description: If you attach a screenshot, redact personal data.
   - type: checkboxes
     id: privacy
     attributes:
       label: Privacy
       options:
-        - label: Ho rimosso dati personali, contenuti dei file, link di trasferimento attivi, password e token.
+        - label: I removed personal data, file contents, active transfer links, passwords, and tokens.
           required: true
